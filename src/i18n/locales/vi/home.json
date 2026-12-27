@@ -1,0 +1,88 @@
+{
+  "eyebrow": "Góc Nhỏ Cho Kỷ Niệm Giáng Sinh",
+  "heroTitle": "Lưu Giữ Kỷ Niệm Giáng Sinh Của Bạn.",
+  "heroSubtitle": "Bước vào không gian photobooth và studio sáng tạo mùa lễ hội. Chụp dải ảnh, chọn khung hình ấm áp, thiết kế thiệp chúc mừng và lưu giữ mọi khoảnh khắc riêng tư ngay trên thiết bị.",
+  "heroStripLabel": "THÁNG 12 · 4 ẢNH",
+  "heroPostcardLabel": "THIỆP CHÚC",
+  "heroPostcardWish": "Giáng Sinh An Lành",
+  "entriesHeading": "Khám Phá Không Gian Studio",
+  "entriesSubheading": "Năm trải nghiệm sáng tạo kết nối liền mạch—không cần đăng ký tài khoản.",
+  "entries": {
+    "photobooth": {
+      "badge": "Chụp Ảnh",
+      "title": "Photobooth Cổ Điển",
+      "description": "Xem trước camera trực tiếp, đếm ngược nhẹ nhàng, chụp lại từng tấm và dải 1, 2, 3, 4 hoặc 6 ảnh.",
+      "cta": "Vào Photobooth"
+    },
+    "studio": {
+      "badge": "Sáng Tạo",
+      "title": "Studio Ảnh Giáng Sinh",
+      "description": "Tinh chỉnh ảnh chụp hoặc ảnh tải lên với bộ lọc lễ hội, nhãn dán, chữ viết và căn chỉnh khung hình.",
+      "cta": "Mở Studio"
+    },
+    "frames": {
+      "title": "Khung Ảnh Giáng Sinh",
+      "description": "Khám phá sáu bộ sưu tập khung ảnh theo từng sắc thái.",
+      "cta": "Xem Khung Ảnh"
+    },
+    "memories": {
+      "title": "Kỷ Niệm Giáng Sinh",
+      "description": "Lưu và viết chú thích riêng tư ngay trên thiết bị của bạn.",
+      "cta": "Mở Kỷ Niệm"
+    },
+    "postcards": {
+      "title": "Thiệp Giáng Sinh",
+      "description": "Biến dải ảnh hoặc khoảnh khắc yêu thích thành tấm thiệp chúc.",
+      "cta": "Tạo Thiệp"
+    }
+  },
+  "framesSection": {
+    "eyebrow": "Bộ Sưu Tập Chọn Lọc",
+    "heading": "Sáu Sắc Thái Khung Ảnh Giáng Sinh",
+    "subheading": "Từ giấy mỹ thuật cổ điển, chất phim hoài niệm đến ánh sao đêm Giáng Sinh.",
+    "viewAll": "Khám Phá Tất Cả Khung Ảnh",
+    "themes": {
+      "classic": {
+        "name": "Giáng Sinh Cổ Điển",
+        "mood": "Giấy ngà ấm áp, xanh thông & nhũ vàng"
+      },
+      "vintage": {
+        "name": "Phim Cổ Điển",
+        "mood": "Viền phim analog & hạt nhiễu hoài niệm"
+      },
+      "snowy": {
+        "name": "Giấc Mơ Tuyết Trắng",
+        "mood": "Sắc trắng sương giá & ánh đông dịu nhẹ"
+      },
+      "cozy": {
+        "name": "Mùa Đông Ấm Áp",
+        "mood": "Chất vải linen, tông cacao & hơi ấm lò sưởi"
+      },
+      "pink": {
+        "name": "Giáng Sinh Hồng",
+        "mood": "Hồng phấn trẻ trung & nét duyên nhũ vàng"
+      },
+      "midnight": {
+        "name": "Đêm Giáng Sinh",
+        "mood": "Xanh đêm thẫm & ánh sao vàng lấp lánh"
+      }
+    }
+  },
+  "memoriesSection": {
+    "eyebrow": "Lưu Giữ Riêng Tư",
+    "heading": "Album Giáng Sinh Riêng Tư Trên Thiết Bị",
+    "description": "Mỗi dải ảnh, tác phẩm studio và tấm thiệp đều được lưu cục bộ trong trình duyệt cùng lời chú thích riêng—không cần tài khoản, không tải lên máy chủ và toàn quyền tải về hoặc xóa bất cứ lúc nào.",
+    "cta": "Vào Kỷ Niệm Giáng Sinh",
+    "sampleCaption1": "Đêm Giáng Sinh bên cây thông · 2026",
+    "sampleCaption2": "Cacao nóng & dải ảnh phim"
+  },
+  "postcardSection": {
+    "eyebrow": "Gửi Trao Hơi Ấm",
+    "heading": "Thiết Kế Tấm Thiệp Giáng Sinh Đầy Ý Nghĩa",
+    "description": "Đặt dải ảnh hoặc bức hình yêu thích lên mẫu thiệp tinh tế, viết lời chúc bằng tiếng Việt hoặc tiếng Anh và xuất ảnh sắc nét để gửi tặng người thân.",
+    "cta": "Mở Studio Thiệp",
+    "previewTo": "Gửi: Người Thương Mến",
+    "previewWish": "Chúc bạn một mùa Giáng Sinh ấm áp, bình an và ngập tràn tiếng cười.",
+    "previewFrom": "Từ: Trân Trọng"
+  }
+}

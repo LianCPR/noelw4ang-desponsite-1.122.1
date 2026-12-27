@@ -1,0 +1,52 @@
+{
+  "eyebrow": "Frames",
+  "title": "Frame a moment",
+  "subtitle": "Six Christmas frames. Your original photo is never changed.",
+  "search": "Search frames",
+  "searchPlaceholder": "Search by name",
+  "categoryLabel": "Collections",
+  "categories": {
+    "all": "All",
+    "timeless": "Timeless",
+    "winter": "Winter",
+    "festive": "Festive"
+  },
+  "select": "Select {{name}}",
+  "selected": "Selected: {{name}}",
+  "use": "Use this frame",
+  "noMatch": "No frames match your search.",
+  "mine": "Your framed photos",
+  "empty": "Nothing framed yet. Choose a frame above to begin.",
+  "designs": {
+    "classic": {
+      "name": "Classic Christmas",
+      "description": "Burgundy, gold rules and holly."
+    },
+    "vintage": {
+      "name": "Vintage Film",
+      "description": "Film edges and warm paper."
+    },
+    "snowy": {
+      "name": "Snowy Dream",
+      "description": "Frosted sky and soft corners."
+    },
+    "cozy": {
+      "name": "Cozy Winter",
+      "description": "Plaid warmth and a tilted print."
+    },
+    "pink": {
+      "name": "Pink Christmas",
+      "description": "Candy stripes and blush."
+    },
+    "midnight": {
+      "name": "Midnight Christmas",
+      "description": "Stars, moon and gold."
+    }
+  },
+  "editor": {
+    "preview": "Framed photo preview",
+    "frame": "Frame",
+    "caption": "Caption",
+    "captionPlaceholder": "Add a few words"
+  }
+}

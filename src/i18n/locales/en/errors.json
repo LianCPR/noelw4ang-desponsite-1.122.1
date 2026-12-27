@@ -1,0 +1,30 @@
+{
+  "boundary": {
+    "title": "Something unexpected happened",
+    "description": "Don't worry—your saved local memories are safe. Try reloading the studio or returning home."
+  },
+  "notFound": {
+    "code": "404",
+    "title": "This corner of the studio wasn't found",
+    "description": "Let's head back to the warm living room or start a fresh photo strip."
+  },
+  "storage": {
+    "unavailable": "Local database is unavailable; using temporary session memory.",
+    "quotaExceeded": "Your browser's local storage is full. Please download your favorite memories and remove older items."
+  },
+  "camera": {
+    "title": "Camera unavailable",
+    "notAllowed": "Camera access was denied. Enable camera permission in your browser settings, or upload photos directly.",
+    "notFound": "No camera was detected on this device. You can still upload photos into Creative Studio.",
+    "notReadable": "Your camera is currently in use by another app. Close the other app and try again.",
+    "overconstrained": "The requested camera settings are not supported on this device. Try switching cameras.",
+    "aborted": "Camera initialization was interrupted. Please try again.",
+    "securityError": "Camera access requires a secure HTTPS connection.",
+    "unsupported": "Your browser does not support live camera capture. Try uploading photos instead.",
+    "disconnected": "Your camera was disconnected during the session. Reconnect it and retry.",
+    "playbackFailed": "Unable to play the live camera stream. Please retry or switch cameras.",
+    "captureFailed": "Could not capture a frame from the camera. Please try again.",
+    "renderFailed": "Could not compose the photo strip image. Please try again.",
+    "unknown": "An unexpected camera error occurred. Please retry or upload photos."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "photo": {
+    "heading": "Photo",
+    "current": "Selected photo",
+    "choose": "Choose photo",
+    "replace": "Replace photo",
+    "remove": "Remove photo",
+    "missing": "This photo is no longer available. Choose another one.",
+    "zoom": "Zoom",
+    "horizontal": "Move left or right",
+    "vertical": "Move up or down",
+    "reset": "Reset position"
+  },
+  "works": {
+    "untitled": "Untitled",
+    "error": "That did not work. Your saved items are safe.",
+    "loading": "Loading…",
+    "open": "Open {{title}}",
+    "rename": "Rename",
+    "duplicate": "Duplicate",
+    "delete": "Delete",
+    "export": "Export",
+    "renameTitle": "Rename",
+    "close": "Close dialog",
+    "name": "Name",
+    "cancel": "Cancel",
+    "save": "Save",
+    "copyOf": "Copy of {{title}}",
+    "duplicated": "Duplicated.",
+    "renamed": "Renamed.",
+    "deleted": "Deleted.",
+    "deleteTitle": "Delete this?",
+    "deleteBody": "“{{title}}” will be deleted. Your photos stay in your library."
+  },
+  "editor": {
+    "back": "Back to gallery",
+    "titleLabel": "Name of this piece",
+    "missingTitle": "Not found",
+    "missingBody": "It may have been deleted.",
+    "status": {
+      "idle": "All changes are saved",
+      "dirty": "Unsaved changes",
+      "saving": "Saving…",
+      "saved": "Saved on this device",
+      "error": "Could not save"
+    },
+    "retry": "Save again",
+    "overflow": "Some text is too long to fit. Shorten it so nothing is cut off.",
+    "fontsFallback": "The web font could not load, so a similar font is used."
+  },
+  "orientation": {
+    "heading": "Shape",
+    "portrait": "Portrait",
+    "landscape": "Landscape",
+    "square": "Square"
+  }
+}

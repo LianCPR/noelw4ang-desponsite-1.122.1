@@ -1,0 +1,252 @@
+{
+  "shared": {
+    "badge": "Legal & Privacy",
+    "lastUpdatedLabel": "Effective & Last Updated:",
+    "lastUpdatedDate": "December 27, 2026",
+    "contentsHeading": "On This Page",
+    "backHome": "Return Home",
+    "switchToPrivacy": "Privacy Policy",
+    "switchToTerms": "Terms of Service"
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "subtitle": "Clear, fair rules for using the NOELW4ANG holiday photobooth, creative studio, and local memory keepsake space.",
+    "summaryTitle": "At a Glance",
+    "summaryPoints": [
+      "No account required: NOELW4ANG runs directly in your browser without registration.",
+      "You own what you create: Your photos, strips, postcards, albums, and scrapbooks remain 100% yours.",
+      "Local storage means local responsibility: Export important memories regularly, as clearing browser data removes local saves.",
+      "Respect others: Only capture or upload photos with the consent of the people pictured and appropriate rights."
+    ],
+    "sections": [
+      {
+        "id": "acceptance",
+        "title": "1. Acceptance of Terms",
+        "paragraphs": [
+          "Welcome to NOELW4ANG (\"we\", \"our\", or the \"Service\"). By accessing or using the NOELW4ANG web application—including the Vintage Photobooth, Christmas Photo Studio, Frames, Memories, Scrapbooks, Postcards, and Export & Share Center—you agree to be bound by these Terms of Service (\"Terms\") and our Privacy Policy.",
+          "If you do not agree with any part of these Terms, please discontinue using the Service. If you are using NOELW4ANG on behalf of another person or organization, you represent that you have authority to accept these Terms."
+        ],
+        "bullets": []
+      },
+      {
+        "id": "service-description",
+        "title": "2. Description of the Service",
+        "paragraphs": [
+          "NOELW4ANG is a free, browser-based, local-first creative web application designed for holiday photography and keepsake making. Specifically, the Service provides:"
+        ],
+        "bullets": [
+          "Vintage Photobooth: Live browser camera preview (when permitted), countdown timers, optional muted-by-default audio cues, retakes, and 1-, 2-, 3-, 4-, or 6-photo strip layouts.",
+          "Christmas Photo Studio & Frames: Client-side editing tools for filters, stickers, captions, and six signature holiday frame themes applied to captured or locally uploaded images.",
+          "Memories & Scrapbooks: Local organization of photos into albums, captions, and multi-photo scrapbook layouts stored in your browser.",
+          "Christmas Postcards: Tools to compose and customize holiday greeting cards.",
+          "Export & Share Center: Client-side rendering and download of PNG, JPEG, WebP, or ZIP archives, plus optional handoff to your device's native share sheet."
+        ]
+      },
+      {
+        "id": "eligibility",
+        "title": "3. Eligibility & Supervision of Minors",
+        "paragraphs": [
+          "NOELW4ANG does not require user accounts or age-gated registration. However, if you are under the age of majority or digital consent in your jurisdiction (for example, under 13 in the United States, or under 16 in certain EU/EEA countries and under Vietnamese child-protection standards), you should use the Service—especially camera access and file sharing—only with the involvement and consent of a parent or legal guardian."
+        ],
+        "bullets": []
+      },
+      {
+        "id": "user-content",
+        "title": "4. Your Content & Ownership",
+        "paragraphs": [
+          "You retain full ownership, copyright, and all other rights to the photos you capture or upload, as well as the captions, albums, scrapbooks, framed images, and postcards you create using NOELW4ANG (\"User Content\").",
+          "Because NOELW4ANG processes and stores your User Content locally on your device, we do not claim any ownership, license, or right to view, host, distribute, or monetize your User Content."
+        ],
+        "bullets": []
+      },
+      {
+        "id": "acceptable-use",
+        "title": "5. Acceptable Use & Respect for Rights",
+        "paragraphs": [
+          "You are solely responsible for your User Content and how you use or share exported files. When using NOELW4ANG, you agree not to:"
+        ],
+        "bullets": [
+          "Capture, upload, edit, or share photos of any person without their knowledge and consent where required by applicable privacy, portrait, or image-rights laws (including personal image rights under the Vietnamese Civil Code and applicable data protection laws).",
+          "Upload or generate content that is unlawful, defamatory, harassing, hateful, sexually explicit, exploitative, or infringes third-party copyright, trademark, or privacy rights.",
+          "Attempt to disrupt, overload, probe, or interfere with the availability, security, or source integrity of the Service, or use automated scraping/abuse tools against our hosting infrastructure."
+        ]
+      },
+      {
+        "id": "intellectual-property",
+        "title": "6. NOELW4ANG Intellectual Property",
+        "paragraphs": [
+          "The NOELW4ANG name, visual design system, user interface, frame artwork, stickers, layout templates, copy, and underlying source code are protected by applicable intellectual property laws. Subject to your compliance with these Terms, we grant you a personal, non-exclusive, non-transferable, revocable license to use the Service and its built-in frames, stickers, and templates to create and export your personal keepsakes and non-commercial holiday greetings."
+        ],
+        "bullets": []
+      },
+      {
+        "id": "local-storage-risk",
+        "title": "7. Local Storage, Session Fallback & Backups",
+        "paragraphs": [
+          "NOELW4ANG stores your projects in your browser's IndexedDB (noelw4ang_db) and lightweight settings in localStorage. If your browser restricts IndexedDB (such as in certain private browsing modes), the app enters a temporary in-memory fallback mode where creations exist only until you download them or close the tab.",
+          "Because we do not operate a cloud backup server, clearing your browser site data, uninstalling your browser, exceeding device storage quotas, or switching devices will permanently remove locally saved items. You are responsible for exporting and backing up important photos and creations via the Export & Share Center."
+        ],
+        "bullets": []
+      },
+      {
+        "id": "third-party",
+        "title": "8. Third-Party Services & Device Features",
+        "paragraphs": [
+          "Certain features rely on your browser, operating system, or external font delivery:"
+        ],
+        "bullets": [
+          "Google Fonts: Typography assets are loaded from Google Fonts. Your use of those font requests is subject to Google's applicable terms and privacy practices.",
+          "Native Web Share & Downloads: When you use the Share action, your operating system's native share sheet determines which apps receive the exported file; those third-party apps are governed by their own terms and privacy policies.",
+          "Hardware & Browser Compatibility: Camera quality, canvas export limits, and Web Share support depend on your device hardware, permissions, and browser version."
+        ]
+      },
+      {
+        "id": "disclaimer",
+        "title": "9. Disclaimer of Warranties",
+        "paragraphs": [
+          "To the fullest extent permitted by applicable law, NOELW4ANG is provided on an \"AS IS\" and \"AS AVAILABLE\" basis without warranties of any kind, whether express, implied, or statutory—including implied warranties of merchantability, fitness for a particular purpose, non-infringement, uninterrupted availability, or error-free operation. We do not guarantee that every browser or camera device will be supported or that local browser storage will never be cleared by your system."
+        ],
+        "bullets": []
+      },
+      {
+        "id": "liability",
+        "title": "10. Limitation of Liability",
+        "paragraphs": [
+          "To the maximum extent permitted by applicable law, NOELW4ANG and its creators or contributors shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of photos, data, goodwill, or profits, arising out of or related to your use of (or inability to use) the Service, including loss of locally stored creations caused by browser resets, private browsing, or device failure.",
+          "Nothing in these Terms excludes or limits liability that cannot lawfully be excluded or limited under applicable consumer protection laws."
+        ],
+        "bullets": []
+      },
+      {
+        "id": "changes-governing",
+        "title": "11. Changes to Terms & Governing Law",
+        "paragraphs": [
+          "We may update these Terms from time to time to reflect improvements to NOELW4ANG or changes in legal requirements. When we do, we will update the \"Effective & Last Updated\" date at the top of this page. Continued use of the Service after updates constitutes acceptance of the revised Terms.",
+          "These Terms are governed by applicable laws, including the laws of the Socialist Republic of Vietnam where applicable, without prejudice to mandatory consumer protection and data privacy rights provided by the laws of your country or region of residence."
+        ],
+        "bullets": []
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "subtitle": "How NOELW4ANG handles your camera, photos, local browser storage, and privacy rights—built local-first from the ground up.",
+    "summaryTitle": "Privacy-First Guarantee",
+    "summaryPoints": [
+      "Zero server uploads: Your camera feed, photos, albums, scrapbooks, and postcards never leave your device unless you explicitly export or share them.",
+      "No accounts or tracking: We do not require sign-in, use advertising cookies, or run third-party analytics trackers.",
+      "Full user control: You can delete any photo, memory, or export log in the app, or clear all site data in your browser at any time.",
+      "Transparent external requests: Only typography (Google Fonts) is fetched externally; native sharing is handled strictly by your OS on your action."
+    ],
+    "sections": [
+      {
+        "id": "overview",
+        "title": "1. Overview & Local-First Architecture",
+        "paragraphs": [
+          "NOELW4ANG is designed as a privacy-first, client-side web application. Unlike cloud photo platforms, we do not operate user accounts, authentication servers, or remote databases for storing your images. Almost all processing—including live camera preview, photo strip composition, canvas filtering, frame rendering, postcard creation, and ZIP packaging—happens entirely inside your web browser."
+        ],
+        "bullets": []
+      },
+      {
+        "id": "data-processed",
+        "title": "2. Information Processed & Stored on Your Device",
+        "paragraphs": [
+          "Depending on the features you choose to use, NOELW4ANG processes and stores the following categories of data locally in your browser:"
+        ],
+        "bullets": [
+          "Camera Stream & Captured/Uploaded Photos: When you grant camera permission in the Vintage Photobooth, your browser accesses your camera via navigator.mediaDevices.getUserMedia solely to display the live viewfinder and capture frames onto an HTML5 Canvas. You may also select local image files from your device. Video streams are never recorded or transmitted to any server.",
+          "Creative Works in IndexedDB (noelw4ang_db): Photos, memories, albums, drafts, framed images, scrapbooks, and postcards you save are stored locally in your browser's IndexedDB database. If IndexedDB is unavailable, items are held temporarily in session memory until you download them or close the tab.",
+          "Preferences in localStorage (noelw4ang-preferences): Stores your chosen interface language (English or Vietnamese), whether you explicitly selected it, your preferred export format (PNG, JPEG, or WebP), and whether photobooth audio cues are enabled (muted by default).",
+          "Export History Metadata in localStorage (noelw4ang-export-history): Stores up to 50 lightweight log entries of your recent exports (filename, source type, file format, status, timestamp, dimensions, and byte size). This log contains no image data and can be cleared at any time."
+        ]
+      },
+      {
+        "id": "no-collection",
+        "title": "3. What We Do Not Collect",
+        "paragraphs": [
+          "NOELW4ANG does not collect, receive, store, or sell:"
+        ],
+        "bullets": [
+          "Your name, email address, phone number, or account credentials.",
+          "Copies of your photos, videos, captions, or postcards on any remote server.",
+          "Advertising identifiers, behavioral tracking cookies, or third-party analytics profiles.",
+          "Precise GPS location data or background device telemetry."
+        ]
+      },
+      {
+        "id": "permissions",
+        "title": "4. Device Permissions & User-Initiated Actions",
+        "paragraphs": [
+          "NOELW4ANG requests device capabilities only when you actively trigger a feature:"
+        ],
+        "bullets": [
+          "Camera Access: Requested only when you click to start the camera in the Photobooth. You can revoke camera permission at any time through your browser's site settings.",
+          "Local File Access: Triggered only when you choose to import/upload an image from your device.",
+          "Audio Cues: Photobooth countdown/shutter cues are muted by default and play locally in your browser only if you enable them.",
+          "Native Share & Downloads: Clicking Download saves a file directly to your device via a local Blob URL. Clicking Share invokes your browser's navigator.share API so your operating system can hand the exported file to an app you choose."
+        ]
+      },
+      {
+        "id": "third-party-services",
+        "title": "5. Third-Party Services & Network Requests",
+        "paragraphs": [
+          "While your creative data stays local, loading the web application itself involves minimal standard web requests:"
+        ],
+        "bullets": [
+          "Google Fonts: Our pages load display and body typefaces (Archivo, Plus Jakarta Sans, Dancing Script) from fonts.googleapis.com and fonts.gstatic.com. When your browser fetches these fonts, Google may receive standard HTTP request information (such as your IP address and browser user-agent) in accordance with Google's Privacy Policy.",
+          "Static Hosting: The hosting provider serving the static application files may maintain standard, temporary web server access logs (such as IP address and request timestamp) for security and reliability.",
+          "OS Share Targets: If you share an exported image via your device's native share sheet, the destination app you select processes that file under its own privacy policy."
+        ]
+      },
+      {
+        "id": "legal-compliance",
+        "title": "6. Legal Bases & Regulatory Compliance",
+        "paragraphs": [
+          "We design and operate NOELW4ANG to align with major privacy and personal data protection frameworks:"
+        ],
+        "bullets": [
+          "Vietnam Personal Data Protection (Decree No. 13/2023/NĐ-CP): Processing of camera imagery and local creations occurs strictly on your device based on your explicit consent and direct action, with no unauthorized collection, server storage, or cross-border transfer of your photos by NOELW4ANG.",
+          "EU/EEA & UK (GDPR / UK GDPR): Where applicable, local processing relies on your explicit consent (camera permission) and your direct request to perform the browser-based service. Data minimization is built in by default because we do not collect personal data on our servers.",
+          "California & US State Privacy Laws (CCPA / CPRA): NOELW4ANG does not sell personal information, does not share personal information for cross-context behavioral advertising, and does not collect sensitive personal information on remote servers."
+        ]
+      },
+      {
+        "id": "your-rights",
+        "title": "7. Your Privacy Rights & How to Exercise Them",
+        "paragraphs": [
+          "Because your photos, memories, preferences, and export logs live directly in your browser rather than on our servers, you can exercise your rights of access, correction, portability, and deletion immediately without submitting a support ticket:"
+        ],
+        "bullets": [
+          "Access & Portability: View all saved photos, albums, scrapbooks, and postcards inside the app, and export them anytime in PNG, JPEG, WebP, or ZIP format.",
+          "Correction & Deletion: Edit captions/albums or delete individual items directly in Memories, Frames, or Postcards, and clear export history in the Export Center.",
+          "Complete Erasure: Clear site data (IndexedDB and localStorage) in your browser settings to permanently remove all NOELW4ANG data from your device.",
+          "Withdraw Consent: Revoke camera permission at any time via your browser's address-bar permissions menu."
+        ]
+      },
+      {
+        "id": "children",
+        "title": "8. Children's Privacy",
+        "paragraphs": [
+          "NOELW4ANG does not knowingly collect personal information from children on any server. Because the Photobooth can access a device camera, we encourage parents and guardians to supervise minors when using camera features and when sharing exported images through third-party apps."
+        ],
+        "bullets": []
+      },
+      {
+        "id": "retention-security",
+        "title": "9. Data Retention & Local Security",
+        "paragraphs": [
+          "Data saved in IndexedDB and localStorage remains on your device until you delete it, clear browser data, or your browser evicts storage under device quota rules. In-memory fallback sessions end as soon as you close or refresh the tab. Because local storage is tied to your browser profile on your device, please protect your device with appropriate screen locks and avoid leaving sensitive photos on shared or public computers."
+        ],
+        "bullets": []
+      },
+      {
+        "id": "updates-contact",
+        "title": "10. Policy Updates & Transparency",
+        "paragraphs": [
+          "If we add new features (for example, any optional online or cloud capability in the future), we will update this Privacy Policy before those changes take effect and revise the \"Effective & Last Updated\" date above. We encourage you to review this page periodically."
+        ],
+        "bullets": []
+      }
+    ]
+  }
+}

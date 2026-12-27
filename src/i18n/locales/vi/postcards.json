@@ -1,0 +1,97 @@
+{
+  "eyebrow": "Xưởng bưu thiếp",
+  "title": "Gửi một chút Giáng sinh",
+  "subtitle": "Chọn mẫu, thêm ảnh và viết lời chúc. Mọi thứ đều ở trên thiết bị này.",
+  "templatesHeading": "Chọn mẫu",
+  "use": "Dùng mẫu {{name}}",
+  "mine": "Bưu thiếp của bạn",
+  "empty": "Chưa có bưu thiếp. Chọn một mẫu ở trên để bắt đầu.",
+  "photoWaiting": "Ảnh bạn đã chọn sẽ được thêm vào.",
+  "templates": {
+    "classic": {
+      "name": "Giáng sinh cổ điển",
+      "description": "Đỏ burgundy, viền vàng và lá ô rô.",
+      "greeting": "Giáng sinh an lành"
+    },
+    "vintage": {
+      "name": "Phim cổ điển",
+      "description": "Viền cuộn phim và giấy ấm.",
+      "greeting": "Mùa lễ hội vui vẻ"
+    },
+    "snowy": {
+      "name": "Giấc mơ tuyết trắng",
+      "description": "Trời sương tuyết, góc bo mềm.",
+      "greeting": "Mùa tuyết rơi"
+    },
+    "cozy": {
+      "name": "Mùa đông ấm áp",
+      "description": "Họa tiết caro ấm và ảnh đặt nghiêng.",
+      "greeting": "Ấm áp yêu thương"
+    },
+    "pink": {
+      "name": "Giáng sinh hồng",
+      "description": "Sọc kẹo và sắc hồng.",
+      "greeting": "Rực rỡ niềm vui"
+    },
+    "midnight": {
+      "name": "Đêm Giáng sinh",
+      "description": "Sao, trăng và ánh vàng.",
+      "greeting": "Đêm bình yên"
+    }
+  },
+  "editor": {
+    "preview": "Xem trước bưu thiếp",
+    "template": "Mẫu",
+    "background": "Nền",
+    "text": "Lời của bạn",
+    "greeting": "Lời mở đầu",
+    "to": "Gửi",
+    "message": "Lời chúc",
+    "from": "Từ",
+    "align": "Căn chữ",
+    "left": "Trái",
+    "center": "Giữa",
+    "right": "Phải",
+    "font": "Kiểu chữ",
+    "display": "Tiêu đề",
+    "sans": "Không chân",
+    "script": "Viết tay",
+    "color": "Màu chữ",
+    "colorDefault": "Mặc định của mẫu",
+    "ornaments": "Trang trí",
+    "on": "Hiện",
+    "off": "Ẩn",
+    "preset": "Lời chúc có sẵn",
+    "presetPlaceholder": "Chọn một lời chúc để điền vào",
+    "stickers": "Nhãn dán",
+    "addSticker": "Thêm {{name}}",
+    "removeSticker": "Gỡ {{name}}"
+  },
+  "colors": {
+    "brown": "Nâu ấm",
+    "burgundy": "Đỏ burgundy",
+    "forest": "Xanh rừng",
+    "cream": "Kem",
+    "gold": "Vàng"
+  },
+  "backgrounds": {
+    "cream": "Kem",
+    "burgundy": "Đỏ burgundy",
+    "kraft": "Giấy kraft",
+    "sepia": "Nâu sepia",
+    "frost": "Sương giá",
+    "dusk": "Chạng vạng",
+    "plaid": "Caro xanh",
+    "cocoa": "Ca cao",
+    "blush": "Hồng phấn",
+    "rose": "Hoa hồng",
+    "night": "Trời đêm",
+    "espresso": "Nâu đậm"
+  },
+  "presets": {
+    "warm": "Chúc bạn một mùa Giáng sinh ấm áp và bình an.",
+    "joy": "Chúc bạn luôn vui tươi và ngập tràn ánh sáng.",
+    "family": "Gửi yêu thương đến bạn và gia đình trong mùa Giáng sinh này.",
+    "newyear": "Giáng sinh an lành và năm mới hạnh phúc!"
+  }
+}

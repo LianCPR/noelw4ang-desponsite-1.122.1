@@ -1,0 +1,252 @@
+{
+  "shared": {
+    "badge": "Pháp Lý & Quyền Riêng Tư",
+    "lastUpdatedLabel": "Hiệu lực & Cập nhật lần cuối:",
+    "lastUpdatedDate": "27 tháng 12, 2026",
+    "contentsHeading": "Mục Lục Trang",
+    "backHome": "Về Trang Chủ",
+    "switchToPrivacy": "Chính Sách Bảo Mật",
+    "switchToTerms": "Điều Khoản Dịch Vụ"
+  },
+  "terms": {
+    "title": "Điều Khoản Dịch Vụ",
+    "subtitle": "Các quy định rõ ràng, minh bạch khi sử dụng photobooth, studio sáng tạo và không gian lưu giữ kỷ niệm Giáng Sinh NOELW4ANG.",
+    "summaryTitle": "Tóm Tắt Nhanh",
+    "summaryPoints": [
+      "Không cần tài khoản: NOELW4ANG hoạt động trực tiếp trên trình duyệt mà không yêu cầu đăng ký.",
+      "Bạn sở hữu tác phẩm của mình: Hình ảnh, dải ảnh, thiệp, album và scrapbook hoàn toàn thuộc quyền sở hữu của bạn.",
+      "Lưu cục bộ đi kèm trách nhiệm sao lưu: Hãy xuất các kỷ niệm quan trọng thường xuyên vì xóa dữ liệu trình duyệt sẽ xóa bản lưu cục bộ.",
+      "Tôn trọng người khác: Chỉ chụp hoặc tải lên hình ảnh khi có sự đồng ý của người trong ảnh và quyền sử dụng hợp pháp."
+    ],
+    "sections": [
+      {
+        "id": "acceptance",
+        "title": "1. Chấp Thuận Điều Khoản",
+        "paragraphs": [
+          "Chào mừng bạn đến với NOELW4ANG (\"chúng tôi\" hoặc \"Dịch vụ\"). Khi truy cập hoặc sử dụng ứng dụng web NOELW4ANG — bao gồm Photobooth Cổ Điển, Studio Ảnh Giáng Sinh, Khung Ảnh, Kỷ Niệm, Scrapbook, Thiệp Giáng Sinh và Trung Tâm Xuất & Chia Sẻ — bạn đồng ý tuân thủ các Điều Khoản Dịch Vụ này (\"Điều Khoản\") và Chính Sách Bảo Mật của chúng tôi.",
+          "Nếu bạn không đồng ý với bất kỳ nội dung nào trong Điều Khoản này, vui lòng ngừng sử dụng Dịch vụ. Nếu bạn sử dụng NOELW4ANG thay mặt cho người khác hoặc tổ chức khác, bạn xác nhận mình có thẩm quyền chấp thuận các Điều Khoản này."
+        ],
+        "bullets": []
+      },
+      {
+        "id": "service-description",
+        "title": "2. Mô Tả Dịch Vụ",
+        "paragraphs": [
+          "NOELW4ANG là ứng dụng web sáng tạo miễn phí, chạy trực tiếp trên trình duyệt với kiến trúc ưu tiên lưu trữ cục bộ (local-first) dành cho chụp ảnh và lưu giữ kỷ niệm mùa lễ hội. Cụ thể, Dịch vụ cung cấp:"
+        ],
+        "bullets": [
+          "Photobooth Cổ Điển: Xem trước camera trực tiếp trên trình duyệt (khi được cấp quyền), bộ đếm ngược, âm thanh tùy chọn (mặc định tắt tiếng), chụp lại tức thì và bố cục dải ảnh 1, 2, 3, 4 hoặc 6 tấm.",
+          "Studio Ảnh & Khung Ảnh Giáng Sinh: Công cụ chỉnh sửa trực tiếp trên trình duyệt gồm bộ lọc màu, nhãn dán, chú thích và sáu bộ khung chủ đề Giáng Sinh áp dụng cho ảnh chụp hoặc ảnh tải lên từ thiết bị.",
+          "Kỷ Niệm & Scrapbook: Sắp xếp ảnh vào album, ghi chú thích và thiết kế trang scrapbook nhiều ảnh được lưu cục bộ trên trình duyệt.",
+          "Thiệp Giáng Sinh: Công cụ thiết kế và tùy biến thiệp chúc mừng Giáng Sinh.",
+          "Trung Tâm Xuất & Chia Sẻ: Kết xuất và tải xuống tệp PNG, JPEG, WebP hoặc gói lưu trữ ZIP ngay trên máy, cùng tùy chọn chuyển tiếp sang bảng chia sẻ gốc của thiết bị."
+        ]
+      },
+      {
+        "id": "eligibility",
+        "title": "3. Đối Tượng Sử Dụng & Giám Sát Trẻ Vị Thành Niên",
+        "paragraphs": [
+          "NOELW4ANG không yêu cầu tạo tài khoản hay đăng ký độ tuổi. Tuy nhiên, nếu bạn chưa đủ tuổi thành niên hoặc tuổi đồng ý số theo pháp luật tại nơi cư trú (ví dụ: dưới 13 tuổi tại Hoa Kỳ, dưới 16 tuổi tại một số quốc gia EU/EEA hoặc theo quy định bảo vệ trẻ em tại Việt Nam), bạn chỉ nên sử dụng Dịch vụ — đặc biệt là quyền truy cập camera và chia sẻ tệp — dưới sự hướng dẫn và đồng ý của cha mẹ hoặc người giám hộ hợp pháp."
+        ],
+        "bullets": []
+      },
+      {
+        "id": "user-content",
+        "title": "4. Nội Dung Của Bạn & Quyền Sở Hữu",
+        "paragraphs": [
+          "Bạn giữ toàn bộ quyền sở hữu, quyền tác giả và mọi quyền hợp pháp khác đối với hình ảnh bạn chụp hoặc tải lên, cũng như các chú thích, album, scrapbook, ảnh lồng khung và thiệp Giáng Sinh do bạn tạo bằng NOELW4ANG (\"Nội Dung Người Dùng\").",
+          "Do NOELW4ANG xử lý và lưu trữ Nội Dung Người Dùng hoàn toàn cục bộ trên thiết bị của bạn, chúng tôi không tuyên bố bất kỳ quyền sở hữu, giấy phép sử dụng hay quyền xem, lưu trữ, phân phối hoặc thương mại hóa Nội Dung Người Dùng của bạn."
+        ],
+        "bullets": []
+      },
+      {
+        "id": "acceptable-use",
+        "title": "5. Quy Tắc Sử Dụng Hợp Lệ & Tôn Trọng Quyền Cá Nhân",
+        "paragraphs": [
+          "Bạn hoàn toàn chịu trách nhiệm về Nội Dung Người Dùng và cách bạn sử dụng hoặc chia sẻ các tệp đã xuất. Khi sử dụng NOELW4ANG, bạn cam kết không:"
+        ],
+        "bullets": [
+          "Chụp, tải lên, chỉnh sửa hoặc chia sẻ hình ảnh của bất kỳ cá nhân nào khi chưa có sự biết và đồng ý của họ theo quy định pháp luật về quyền riêng tư và quyền đối với hình ảnh cá nhân (bao gồm Bộ luật Dân sự Việt Nam và các quy định bảo vệ dữ liệu cá nhân hiện hành).",
+          "Tải lên hoặc tạo nội dung vi phạm pháp luật, phỉ báng, quấy rối, kích động thù hận, khiêu dâm, bóc lột hoặc xâm phạm bản quyền, nhãn hiệu hay quyền riêng tư của bên thứ ba.",
+          "Tìm cách phá hoại, gây quá tải, dò quét lỗ hổng hoặc can thiệp vào tính sẵn sàng, bảo mật hay tính toàn vẹn của Dịch vụ và hạ tầng lưu trữ."
+        ]
+      },
+      {
+        "id": "intellectual-property",
+        "title": "6. Quyền Sở Hữu Trí Tuệ Của NOELW4ANG",
+        "paragraphs": [
+          "Tên gọi NOELW4ANG, hệ thống thiết kế, giao diện người dùng, mẫu khung ảnh, nhãn dán, bố cục mẫu, nội dung chữ và mã nguồn đều được bảo vệ bởi pháp luật sở hữu trí tuệ hiện hành. Khi bạn tuân thủ các Điều Khoản này, chúng tôi cấp cho bạn quyền sử dụng cá nhân, không độc quyền, không chuyển nhượng và có thể thu hồi để sử dụng Dịch vụ cùng các khung ảnh, nhãn dán và mẫu có sẵn nhằm tạo và xuất kỷ niệm cá nhân cũng như thiệp chúc mừng phi thương mại."
+        ],
+        "bullets": []
+      },
+      {
+        "id": "local-storage-risk",
+        "title": "7. Lưu Trữ Cục Bộ, Chế Độ Tạm Thời & Sao Lưu",
+        "paragraphs": [
+          "NOELW4ANG lưu các dự án của bạn trong IndexedDB của trình duyệt (noelw4ang_db) và các tùy chọn nhẹ trong localStorage. Nếu trình duyệt hạn chế IndexedDB (chẳng hạn ở một số chế độ ẩn danh), ứng dụng sẽ chuyển sang chế độ bộ nhớ tạm thời (in-memory fallback), nơi tác phẩm chỉ tồn tại cho đến khi bạn tải xuống hoặc đóng tab.",
+          "Vì chúng tôi không vận hành máy chủ sao lưu đám mây, việc xóa dữ liệu trang web của trình duyệt, gỡ cài đặt trình duyệt, vượt hạn mức bộ nhớ thiết bị hoặc đổi thiết bị sẽ làm mất vĩnh viễn dữ liệu lưu cục bộ. Bạn có trách nhiệm xuất và sao lưu các hình ảnh, kỷ niệm quan trọng thông qua Trung Tâm Xuất & Chia Sẻ."
+        ],
+        "bullets": []
+      },
+      {
+        "id": "third-party",
+        "title": "8. Dịch Vụ Bên Thứ Ba & Tính Năng Thiết Bị",
+        "paragraphs": [
+          "Một số tính năng phụ thuộc vào trình duyệt, hệ điều hành của bạn hoặc dịch vụ cung cấp phông chữ bên ngoài:"
+        ],
+        "bullets": [
+          "Google Fonts: Phông chữ hiển thị được tải từ Google Fonts. Việc trình duyệt gửi yêu cầu tải phông chữ tuân theo điều khoản và chính sách quyền riêng tư của Google.",
+          "Chia Sẻ Gốc & Tải Xuống: Khi bạn chọn Chia Sẻ, bảng chia sẻ gốc của hệ điều hành sẽ quyết định ứng dụng nào nhận tệp đã xuất; các ứng dụng bên thứ ba đó chịu sự điều chỉnh bởi điều khoản và chính sách riêng của họ.",
+          "Phần Cứng & Trình Duyệt: Chất lượng camera, giới hạn kích thước xuất canvas và hỗ trợ Web Share phụ thuộc vào phần cứng thiết bị, quyền cấp phép và phiên bản trình duyệt của bạn."
+        ]
+      },
+      {
+        "id": "disclaimer",
+        "title": "9. Tuyên Bố Miễn Trừ Bảo Đảm",
+        "paragraphs": [
+          "Trong phạm vi tối đa được pháp luật hiện hành cho phép, NOELW4ANG được cung cấp theo nguyên trạng (\"AS IS\") và theo khả năng sẵn có (\"AS AVAILABLE\") mà không kèm theo bất kỳ bảo đảm nào, dù rõ ràng hay ngụ ý — bao gồm bảo đảm về khả năng thương mại, sự phù hợp cho một mục đích cụ thể, không vi phạm, hoạt động liên tục hay không có lỗi. Chúng tôi không bảo đảm mọi trình duyệt hoặc camera đều tương thích hoàn toàn, hoặc bộ nhớ cục bộ của trình duyệt sẽ không bị hệ thống xóa."
+        ],
+        "bullets": []
+      },
+      {
+        "id": "liability",
+        "title": "10. Giới Hạn Trách Nhiệm Pháp Lý",
+        "paragraphs": [
+          "Trong phạm vi tối đa được pháp luật hiện hành cho phép, NOELW4ANG cùng các tác giả và người đóng góp không chịu trách nhiệm đối với bất kỳ thiệt hại gián tiếp, ngẫu nhiên, đặc biệt, hệ quả hoặc mang tính trừng phạt nào, hay bất kỳ tổn thất nào về hình ảnh, dữ liệu, uy tín hoặc lợi nhuận phát sinh từ việc sử dụng (hoặc không thể sử dụng) Dịch vụ, bao gồm mất dữ liệu lưu cục bộ do đặt lại trình duyệt, duyệt web ẩn danh hoặc hỏng hóc thiết bị.",
+          "Không có nội dung nào trong Điều Khoản này loại trừ hoặc giới hạn trách nhiệm pháp lý mà pháp luật bảo vệ người tiêu dùng hiện hành không cho phép loại trừ."
+        ],
+        "bullets": []
+      },
+      {
+        "id": "changes-governing",
+        "title": "11. Thay Đổi Điều Khoản & Luật Điều Chỉnh",
+        "paragraphs": [
+          "Chúng tôi có thể cập nhật các Điều Khoản này theo thời gian để phản ánh các cải tiến của NOELW4ANG hoặc thay đổi về yêu cầu pháp lý. Khi cập nhật, chúng tôi sẽ sửa ngày \"Hiệu lực & Cập nhật lần cuối\" ở đầu trang. Việc tiếp tục sử dụng Dịch vụ sau khi cập nhật đồng nghĩa với việc bạn chấp nhận Điều Khoản sửa đổi.",
+          "Các Điều Khoản này được điều chỉnh bởi pháp luật hiện hành, bao gồm pháp luật nước Cộng hòa Xã hội Chủ nghĩa Việt Nam khi áp dụng, và không làm ảnh hưởng đến các quyền bắt buộc về bảo vệ người tiêu dùng và quyền riêng tư dữ liệu theo pháp luật tại quốc gia hoặc khu vực cư trú của bạn."
+        ],
+        "bullets": []
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Chính Sách Bảo Mật",
+    "subtitle": "Cách NOELW4ANG xử lý camera, hình ảnh, bộ nhớ cục bộ trên trình duyệt và các quyền riêng tư của bạn — được xây dựng theo nguyên tắc ưu tiên cục bộ (local-first).",
+    "summaryTitle": "Cam Kết Ưu Tiên Riêng Tư",
+    "summaryPoints": [
+      "Không tải lên máy chủ: Luồng camera, ảnh chụp, album, scrapbook và thiệp của bạn không bao giờ rời khỏi thiết bị trừ khi bạn chủ động xuất hoặc chia sẻ.",
+      "Không tài khoản, không theo dõi: Chúng tôi không yêu cầu đăng nhập, không dùng cookie quảng cáo và không gắn công cụ phân tích theo dõi bên thứ ba.",
+      "Toàn quyền kiểm soát: Bạn có thể xóa từng ảnh, kỷ niệm, nhật ký xuất ngay trong ứng dụng hoặc xóa toàn bộ dữ liệu trang web trên trình duyệt bất kỳ lúc nào.",
+      "Minh bạch kết nối ngoài: Chỉ phông chữ (Google Fonts) được tải từ bên ngoài; tính năng chia sẻ gốc do chính hệ điều hành của bạn thực hiện khi bạn bấm nút."
+    ],
+    "sections": [
+      {
+        "id": "overview",
+        "title": "1. Tổng Quan & Kiến Trúc Ưu Tiên Cục Bộ",
+        "paragraphs": [
+          "NOELW4ANG được thiết kế như một ứng dụng web ưu tiên quyền riêng tư và xử lý hoàn toàn phía máy khách (client-side). Khác với các nền tảng ảnh đám mây, chúng tôi không vận hành hệ thống tài khoản, máy chủ xác thực hay cơ sở dữ liệu từ xa để lưu trữ hình ảnh của bạn. Gần như toàn bộ quá trình xử lý — bao gồm xem trước camera trực tiếp, ghép dải ảnh, áp bộ lọc trên canvas, lồng khung, tạo thiệp và nén tệp ZIP — diễn ra ngay trong trình duyệt của bạn."
+        ],
+        "bullets": []
+      },
+      {
+        "id": "data-processed",
+        "title": "2. Dữ Liệu Được Xử Lý & Lưu Trữ Trên Thiết Bị Của Bạn",
+        "paragraphs": [
+          "Tùy vào các tính năng bạn sử dụng, NOELW4ANG chỉ xử lý và lưu trữ cục bộ trên trình duyệt các nhóm dữ liệu sau:"
+        ],
+        "bullets": [
+          "Luồng Camera & Ảnh Chụp / Tải Lên: Khi bạn cấp quyền camera trong Photobooth Cổ Điển, trình duyệt truy cập camera qua API navigator.mediaDevices.getUserMedia chỉ để hiển thị khung ngắm trực tiếp và chụp khung hình lên HTML5 Canvas. Bạn cũng có thể chọn tệp ảnh sẵn có từ thiết bị. Luồng video không bao giờ được ghi hình ngầm hay truyền về máy chủ.",
+          "Tác Phẩm Sáng Tạo Trong IndexedDB (noelw4ang_db): Hình ảnh, kỷ niệm, album, bản nháp, ảnh lồng khung, scrapbook và thiệp bạn lưu được giữ cục bộ trong cơ sở dữ liệu IndexedDB của trình duyệt. Nếu IndexedDB không khả dụng, dữ liệu được giữ tạm thời trong bộ nhớ phiên làm việc cho đến khi bạn tải xuống hoặc đóng tab.",
+          "Tùy Chọn Trong localStorage (noelw4ang-preferences): Lưu ngôn ngữ giao diện bạn chọn (Tiếng Anh hoặc Tiếng Việt), trạng thái lựa chọn ngôn ngữ, định dạng xuất ưa thích (PNG, JPEG hoặc WebP) và tùy chọn âm thanh đếm ngược/chụp ảnh (mặc định tắt).",
+          "Nhật Ký Lịch Sử Xuất Trong localStorage (noelw4ang-export-history): Lưu tối đa 50 bản ghi siêu dữ liệu gọn nhẹ về các lần xuất gần đây (tên tệp, loại nguồn, định dạng, trạng thái, thời gian xuất, kích thước ảnh và dung lượng byte). Danh sách này không chứa dữ liệu hình ảnh và có thể xóa bất cứ lúc nào."
+        ]
+      },
+      {
+        "id": "no-collection",
+        "title": "3. Những Dữ Liệu Chúng Tôi Không Thu Thập",
+        "paragraphs": [
+          "NOELW4ANG không thu thập, không tiếp nhận, không lưu giữ từ xa và không mua bán:"
+        ],
+        "bullets": [
+          "Họ tên, địa chỉ email, số điện thoại hay thông tin đăng nhập của bạn.",
+          "Bản sao hình ảnh, video, chú thích hoặc thiệp của bạn trên bất kỳ máy chủ từ xa nào.",
+          "Mã định danh quảng cáo, cookie theo dõi hành vi hay hồ sơ phân tích của bên thứ ba.",
+          "Dữ liệu vị trí GPS chính xác hoặc dữ liệu đo từ xa chạy ngầm."
+        ]
+      },
+      {
+        "id": "permissions",
+        "title": "4. Quyền Thiết Bị & Thao Tác Chủ Động Của Người Dùng",
+        "paragraphs": [
+          "NOELW4ANG chỉ yêu cầu quyền truy cập thiết bị khi bạn chủ động kích hoạt tính năng:"
+        ],
+        "bullets": [
+          "Quyền Camera: Chỉ được yêu cầu khi bạn bấm nút bật camera trong Photobooth. Bạn có thể thu hồi quyền camera bất kỳ lúc nào trong phần cài đặt trang web của trình duyệt.",
+          "Truy Cập Tệp Cục Bộ: Chỉ mở hộp thoại chọn tệp khi bạn chủ động chọn tải ảnh từ thiết bị lên studio hoặc bộ nhớ kỷ niệm.",
+          "Âm Thanh Gợi Ý: Âm thanh đếm ngược và chụp ảnh mặc định được tắt và chỉ phát cục bộ trên trình duyệt nếu bạn tự bật.",
+          "Tải Xuống & Chia Sẻ Gốc: Khi bấm Tải xuống, tệp được lưu trực tiếp về máy thông qua đường dẫn Blob cục bộ. Khi bấm Chia sẻ, ứng dụng gọi API navigator.share của trình duyệt để hệ điều hành chuyển tệp sang ứng dụng bạn tự chọn."
+        ]
+      },
+      {
+        "id": "third-party-services",
+        "title": "5. Dịch Vụ Bên Thứ Ba & Yêu Cầu Mạng",
+        "paragraphs": [
+          "Mặc dù dữ liệu sáng tạo của bạn nằm hoàn toàn cục bộ, việc tải bản thân trang web có phát sinh một số yêu cầu web tiêu chuẩn tối thiểu:"
+        ],
+        "bullets": [
+          "Google Fonts: Trang web tải các bộ phông chữ (Archivo, Plus Jakarta Sans, Dancing Script) từ fonts.googleapis.com và fonts.gstatic.com. Khi trình duyệt tải phông chữ, Google có thể nhận được thông tin yêu cầu HTTP tiêu chuẩn (như địa chỉ IP và thông tin trình duyệt) theo Chính sách Quyền riêng tư của Google.",
+          "Lưu Trữ Tệp Tĩnh (Static Hosting): Nhà cung cấp hạ tầng phân phối tệp tĩnh của trang web có thể ghi nhận nhật ký truy cập máy chủ tiêu chuẩn ở mức tối thiểu (như địa chỉ IP và thời điểm truy cập) nhằm bảo đảm an ninh và vận hành.",
+          "Ứng Dụng Đích Khi Chia Sẻ: Nếu bạn chia sẻ ảnh đã xuất qua bảng chia sẻ gốc của thiết bị, ứng dụng bạn chọn để nhận tệp sẽ xử lý tệp đó theo chính sách bảo mật riêng của họ."
+        ]
+      },
+      {
+        "id": "legal-compliance",
+        "title": "6. Căn Cứ Pháp Lý & Tuân Thủ Quy Định",
+        "paragraphs": [
+          "Chúng tôi thiết kế và vận hành NOELW4ANG phù hợp với các quy định pháp luật về bảo vệ dữ liệu cá nhân và quyền riêng tư:"
+        ],
+        "bullets": [
+          "Pháp Luật Việt Nam (Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân): Việc xử lý hình ảnh camera và tác phẩm sáng tạo diễn ra hoàn toàn trên thiết bị của bạn dựa trên sự đồng ý rõ ràng và thao tác trực tiếp của bạn; NOELW4ANG không thu thập trái phép, không lưu trữ trên máy chủ và không chuyển dữ liệu hình ảnh của bạn ra nước ngoài.",
+          "EU/EEA & Vương Quốc Anh (GDPR / UK GDPR): Khi áp dụng, việc xử lý cục bộ dựa trên sự đồng ý rõ ràng (quyền camera) và yêu cầu trực tiếp của bạn để thực hiện tính năng ngay trên trình duyệt. Nguyên tắc tối thiểu hóa dữ liệu được bảo đảm mặc định vì chúng tôi không thu thập dữ liệu cá nhân về máy chủ.",
+          "Pháp Luật Quyền Riêng Tư Hoa Kỳ / California (CCPA / CPRA): NOELW4ANG không bán thông tin cá nhân, không chia sẻ thông tin cá nhân cho quảng cáo hành vi đa ngữ cảnh và không thu thập thông tin cá nhân nhạy cảm trên máy chủ từ xa."
+        ]
+      },
+      {
+        "id": "your-rights",
+        "title": "7. Quyền Riêng Tư Của Bạn & Cách Thực Hiện",
+        "paragraphs": [
+          "Vì hình ảnh, kỷ niệm, tùy chọn và nhật ký xuất nằm trực tiếp trên trình duyệt của bạn thay vì trên máy chủ của chúng tôi, bạn có thể thực hiện ngay các quyền truy cập, chỉnh sửa, di chuyển dữ liệu và xóa bỏ mà không cần gửi yêu cầu hỗ trợ:"
+        ],
+        "bullets": [
+          "Truy Cập & Di Chuyển Dữ Liệu: Xem toàn bộ ảnh, album, scrapbook và thiệp đã lưu ngay trong ứng dụng và xuất ra định dạng PNG, JPEG, WebP hoặc ZIP bất kỳ lúc nào.",
+          "Chỉnh Sửa & Xóa: Chỉnh sửa chú thích/album hoặc xóa từng mục trong Kỷ Niệm, Khung Ảnh, Thiệp Giáng Sinh và xóa lịch sử xuất tại Trung Tâm Xuất.",
+          "Xóa Toàn Bộ Dữ Liệu: Xóa dữ liệu trang web (IndexedDB và localStorage) trong phần cài đặt trình duyệt để xóa vĩnh viễn mọi dữ liệu NOELW4ANG khỏi thiết bị.",
+          "Rút Lại Sự Đồng Ý: Thu hồi quyền camera bất kỳ lúc nào thông qua biểu tượng cài đặt quyền trên thanh địa chỉ trình duyệt."
+        ]
+      },
+      {
+        "id": "children",
+        "title": "8. Quyền Riêng Tư Của Trẻ Em",
+        "paragraphs": [
+          "NOELW4ANG không chủ đích thu thập thông tin cá nhân của trẻ em trên bất kỳ máy chủ nào. Do tính năng Photobooth có thể sử dụng camera thiết bị, chúng tôi khuyến khích cha mẹ hoặc người giám hộ giám sát trẻ vị thành niên khi sử dụng camera và khi chia sẻ ảnh đã xuất qua các ứng dụng bên thứ ba."
+        ],
+        "bullets": []
+      },
+      {
+        "id": "retention-security",
+        "title": "9. Thời Gian Lưu Trữ & An Toàn Dữ Liệu Cục Bộ",
+        "paragraphs": [
+          "Dữ liệu lưu trong IndexedDB và localStorage tồn tại trên thiết bị của bạn cho đến khi bạn tự xóa, xóa dữ liệu trình duyệt hoặc trình duyệt giải phóng dung lượng theo hạn mức thiết bị. Phiên dùng bộ nhớ tạm thời sẽ kết thúc ngay khi bạn đóng hoặc tải lại tab. Vì dữ liệu gắn với hồ sơ trình duyệt trên thiết bị của bạn, vui lòng bảo vệ thiết bị bằng khóa màn hình và tránh lưu ảnh nhạy cảm trên máy tính dùng chung hoặc công cộng."
+        ],
+        "bullets": []
+      },
+      {
+        "id": "updates-contact",
+        "title": "10. Cập Nhật Chính Sách & Minh Bạch Thông Tin",
+        "paragraphs": [
+          "Nếu trong tương lai chúng tôi bổ sung các tính năng mới (ví dụ như tính năng trực tuyến hoặc đám mây tùy chọn), chúng tôi sẽ cập nhật Chính Sách Bảo Mật này trước khi áp dụng và điều chỉnh ngày \"Hiệu lực & Cập nhật lần cuối\" ở đầu trang. Chúng tôi khuyến khích bạn xem lại trang này định kỳ."
+        ],
+        "bullets": []
+      }
+    ]
+  }
+}

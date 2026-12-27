@@ -1,0 +1,52 @@
+{
+  "eyebrow": "Khung ảnh",
+  "title": "Đóng khung một khoảnh khắc",
+  "subtitle": "Sáu khung Giáng sinh. Ảnh gốc không bao giờ bị thay đổi.",
+  "search": "Tìm khung",
+  "searchPlaceholder": "Tìm theo tên",
+  "categoryLabel": "Bộ sưu tập",
+  "categories": {
+    "all": "Tất cả",
+    "timeless": "Vượt thời gian",
+    "winter": "Mùa đông",
+    "festive": "Lễ hội"
+  },
+  "select": "Chọn {{name}}",
+  "selected": "Đã chọn: {{name}}",
+  "use": "Dùng khung này",
+  "noMatch": "Không có khung nào khớp.",
+  "mine": "Ảnh đã đóng khung",
+  "empty": "Chưa có ảnh nào. Chọn một khung ở trên để bắt đầu.",
+  "designs": {
+    "classic": {
+      "name": "Giáng sinh cổ điển",
+      "description": "Đỏ burgundy, viền vàng và lá ô rô."
+    },
+    "vintage": {
+      "name": "Phim cổ điển",
+      "description": "Viền cuộn phim và giấy ấm."
+    },
+    "snowy": {
+      "name": "Giấc mơ tuyết trắng",
+      "description": "Trời sương tuyết, góc bo mềm."
+    },
+    "cozy": {
+      "name": "Mùa đông ấm áp",
+      "description": "Họa tiết caro ấm và ảnh đặt nghiêng."
+    },
+    "pink": {
+      "name": "Giáng sinh hồng",
+      "description": "Sọc kẹo và sắc hồng."
+    },
+    "midnight": {
+      "name": "Đêm Giáng sinh",
+      "description": "Sao, trăng và ánh vàng."
+    }
+  },
+  "editor": {
+    "preview": "Xem trước ảnh đóng khung",
+    "frame": "Khung",
+    "caption": "Chú thích",
+    "captionPlaceholder": "Thêm vài chữ"
+  }
+}

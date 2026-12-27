@@ -1,0 +1,159 @@
+{
+  "eyebrow": "Export & Share",
+  "title": "Export Center",
+  "subtitle": "Turn your photos, strips, postcards, frames and scrapbook pages into files you can keep and share.",
+  "privacy": "Everything is created on this device. Nothing is uploaded.",
+  "back": "Back to your project",
+  "sources": {
+    "heading": "1. Choose what to export",
+    "tabsLabel": "Kinds of content",
+    "tabs": {
+      "photos": "Photos",
+      "compositions": "Photo strips",
+      "scrapbooks": "Scrapbooks",
+      "albums": "Albums",
+      "memories": "Memories",
+      "postcards": "Postcards",
+      "frames": "Framed photos"
+    },
+    "tabHint": {
+      "photos": "Your original photos, one file each.",
+      "compositions": "Finished photobooth compositions.",
+      "scrapbooks": "Finished scrapbook pages.",
+      "albums": "Exports every photo in the album, in order.",
+      "memories": "Exports the photos of a memory.",
+      "postcards": "Your saved postcards.",
+      "frames": "Your framed photos."
+    },
+    "empty": {
+      "photos": "No photos yet. Take some in the Photobooth.",
+      "compositions": "No finished photo strips yet.",
+      "scrapbooks": "No scrapbooks yet.",
+      "albums": "No albums with photos yet.",
+      "memories": "No memories with photos yet.",
+      "postcards": "No postcards yet.",
+      "frames": "No framed photos yet."
+    },
+    "selected": "{{count}} selected",
+    "selectAll": "Select all shown",
+    "clearSelection": "Clear selection",
+    "loadMore": "Load more photos",
+    "photoLabel": "Photo from {{date}}",
+    "photoNumber": "Photo {{index}}",
+    "untitled": "Untitled",
+    "photosInGroup": "{{count}} photos"
+  },
+  "settings": {
+    "heading": "2. Choose how it is saved",
+    "format": {
+      "heading": "File format",
+      "png": "PNG",
+      "jpeg": "JPEG",
+      "webp": "WebP",
+      "pngHint": "Lossless, crisp text. Larger files.",
+      "jpegHint": "Small files that open everywhere.",
+      "webpHint": "Small files with high quality.",
+      "unsupported": "Not supported by this browser",
+      "detecting": "Checking what this browser can save…"
+    },
+    "quality": {
+      "label": "Compression quality",
+      "value": "{{value}}%",
+      "hint": "Higher quality means a larger file. PNG is always lossless, so it has no quality setting."
+    },
+    "size": {
+      "heading": "Image size",
+      "full": "Full size, up to {{px}} px",
+      "medium": "Medium, up to {{px}} px",
+      "small": "Small, up to {{px}} px",
+      "hint": "Longest side, in pixels. Single photos are never enlarged; designs are drawn at the chosen size. The maximum is set by the app."
+    }
+  },
+  "preview": {
+    "heading": "Preview",
+    "none": "Select something to see a preview.",
+    "loading": "Preparing preview…",
+    "alt": "Preview of {{title}}",
+    "failed": "The preview could not be created.",
+    "note": "Preview of the first selected item, drawn the same way as the final file.",
+    "output": "Saved as {{format}}, up to {{px}} px on the long side"
+  },
+  "actions": {
+    "export": "Export {{count}} selected",
+    "exporting": "Exporting…",
+    "cancel": "Cancel export",
+    "retry": "Retry failed",
+    "retryOne": "Retry",
+    "download": "Download",
+    "downloadAll": "Download all as ZIP",
+    "share": "Share",
+    "shareAll": "Share all",
+    "newExport": "Start a new export"
+  },
+  "progress": {
+    "heading": "3. Your files",
+    "summary": "{{done}} of {{total}} finished",
+    "failedCount": "{{count}} failed",
+    "cancelling": "Cancelling…",
+    "listLabel": "Export progress",
+    "status": {
+      "queued": "Waiting",
+      "running": "Working",
+      "done": "Ready",
+      "failed": "Failed",
+      "cancelled": "Cancelled"
+    },
+    "finished": "Export finished: {{done}} ready, {{failed}} failed, {{cancelled}} cancelled.",
+    "size": "{{width}} × {{height}} px · {{size}}",
+    "passthrough": "Original quality, not re-encoded",
+    "fontsFallback": "A similar font was used because the web font could not load."
+  },
+  "share": {
+    "unsupported": "Sharing files is not available on this device. Use Download instead.",
+    "shared": "Shared.",
+    "cancelled": "Sharing was cancelled.",
+    "failed": "Sharing did not work. You can still download the files.",
+    "note": "Sharing opens your device's own share sheet. The app never uploads your files."
+  },
+  "history": {
+    "heading": "Recent exports",
+    "empty": "Nothing exported yet.",
+    "clear": "Clear list",
+    "clearTitle": "Clear the export list?",
+    "clearBody": "This only clears the list. Your exported files and your projects are not affected.",
+    "clearConfirm": "Clear list",
+    "note": "This list shows file names only. The files themselves are kept by your browser or device.",
+    "failed": "Failed"
+  },
+  "empty": {
+    "title": "Nothing to export yet",
+    "body": "Create something in the Photobooth, Postcards, Frames, Memories or Scrapbook first, then come back here.",
+    "photobooth": "Open the Photobooth"
+  },
+  "errors": {
+    "unsupported_format": "This browser cannot save that format. Choose another one.",
+    "source_missing": "The original is no longer available.",
+    "source_invalid": "The image could not be read.",
+    "render_failed": "The image could not be created.",
+    "encode_failed": "The file could not be saved in that format.",
+    "cancelled": "Cancelled.",
+    "loadFailed": "Your projects could not be loaded.",
+    "zipTooLarge": "These files are too large for a single ZIP. Download them one by one.",
+    "generic": "Something went wrong. Your projects are safe.",
+    "photo_required": "Add a photo to this design before exporting it."
+  },
+  "a11y": {
+    "itemList": "Items you can export",
+    "selectItem": "Select {{title}}",
+    "progressItem": "{{filename}}: {{status}}",
+    "exportActions": "Export actions"
+  },
+  "entry": {
+    "photo": "Photo",
+    "composition": "Photo strip",
+    "scrapbook": "Scrapbook page",
+    "archive": "ZIP archive",
+    "postcard": "Postcard",
+    "frame": "Framed photo"
+  }
+}

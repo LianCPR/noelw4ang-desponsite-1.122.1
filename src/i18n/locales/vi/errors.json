@@ -1,0 +1,30 @@
+{
+  "boundary": {
+    "title": "Đã có sự cố ngoài ý muốn",
+    "description": "Đừng lo lắng—các kỷ niệm lưu trên thiết bị của bạn vẫn an toàn. Hãy thử tải lại hoặc quay về trang chủ."
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Không tìm thấy góc studio này",
+    "description": "Hãy quay lại phòng chính ấm áp hoặc bắt đầu một dải ảnh Giáng Sinh mới."
+  },
+  "storage": {
+    "unavailable": "Cơ sở dữ liệu cục bộ không khả dụng; đang sử dụng bộ nhớ tạm của phiên.",
+    "quotaExceeded": "Bộ nhớ trình duyệt đã đầy. Vui lòng tải về các kỷ niệm yêu thích và xóa bớt mục cũ."
+  },
+  "camera": {
+    "title": "Camera không khả dụng",
+    "notAllowed": "Quyền truy cập camera bị từ chối. Hãy bật lại quyền trong cài đặt trình duyệt hoặc tải ảnh lên trực tiếp.",
+    "notFound": "Không tìm thấy camera trên thiết bị này. Bạn vẫn có thể tải ảnh lên Studio Sáng Tạo.",
+    "notReadable": "Camera đang được ứng dụng khác sử dụng. Hãy đóng ứng dụng đó và thử lại.",
+    "overconstrained": "Thiết bị không hỗ trợ cấu hình camera đã chọn. Hãy thử đổi camera.",
+    "aborted": "Quá trình khởi động camera bị gián đoạn. Vui lòng thử lại.",
+    "securityError": "Truy cập camera yêu cầu kết nối HTTPS an toàn.",
+    "unsupported": "Trình duyệt của bạn không hỗ trợ chụp ảnh trực tiếp. Hãy thử tải ảnh lên.",
+    "disconnected": "Camera đã bị ngắt kết nối trong phiên chụp. Hãy kết nối lại và thử lại.",
+    "playbackFailed": "Không thể phát luồng video camera. Vui lòng thử lại hoặc đổi camera.",
+    "captureFailed": "Không thể chụp khung hình từ camera. Vui lòng thử lại.",
+    "renderFailed": "Không thể ghép dải ảnh. Vui lòng thử lại.",
+    "unknown": "Đã xảy ra lỗi camera không mong muốn. Vui lòng thử lại hoặc tải ảnh lên."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "brandName": "NOELW4ANG",
+  "tagline": "Lưu Giữ Kỷ Niệm Giáng Sinh Của Bạn.",
+  "actions": {
+    "getStarted": "Bắt Đầu Chụp Ảnh",
+    "openStudio": "Mở Studio Sáng Tạo",
+    "browseFrames": "Xem Khung Ảnh",
+    "viewMemories": "Xem Kỷ Niệm",
+    "openPostcards": "Tạo Thiệp Giáng Sinh",
+    "export": "Xuất & Chia Sẻ",
+    "reload": "Tải Lại Studio",
+    "backHome": "Về Trang Chủ",
+    "close": "Đóng",
+    "retry": "Thử Lại"
+  },
+  "language": {
+    "label": "Ngôn ngữ",
+    "en": "English",
+    "vi": "Tiếng Việt",
+    "switchTo": "Chuyển ngôn ngữ sang {{lang}}"
+  },
+  "privacy": {
+    "localBadge": "Riêng tư & lưu trên thiết bị — ảnh không bao giờ được tải lên máy chủ.",
+    "memoryFallbackNotice": "Bộ nhớ trình duyệt không khả dụng trong phiên này. Tác phẩm được giữ tạm thời cho đến khi bạn tải xuống."
+  },
+  "status": {
+    "loading": "Đang chuẩn bị studio Giáng Sinh...",
+    "comingSoon": "Nền tảng mô-đun đã sẵn sàng — trải nghiệm đầy đủ sẽ được hoàn thiện ở các giai đoạn tiếp theo."
+  },
+  "a11y": {
+    "skipToContent": "Chuyển đến nội dung chính",
+    "mainNavigation": "Điều hướng chính",
+    "mobileNavigation": "Điều hướng di động"
+  }
+}

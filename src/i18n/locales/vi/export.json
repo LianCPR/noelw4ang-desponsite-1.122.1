@@ -1,0 +1,159 @@
+{
+  "eyebrow": "Xuất & Chia sẻ",
+  "title": "Trung tâm xuất ảnh",
+  "subtitle": "Biến ảnh, dải ảnh, bưu thiếp, khung và trang scrapbook thành tệp để lưu giữ và chia sẻ.",
+  "privacy": "Mọi thứ được tạo ngay trên thiết bị này. Không có gì được tải lên.",
+  "back": "Quay lại dự án của bạn",
+  "sources": {
+    "heading": "1. Chọn nội dung cần xuất",
+    "tabsLabel": "Các loại nội dung",
+    "tabs": {
+      "photos": "Ảnh",
+      "compositions": "Dải ảnh",
+      "scrapbooks": "Scrapbook",
+      "albums": "Album",
+      "memories": "Kỷ niệm",
+      "postcards": "Bưu thiếp",
+      "frames": "Ảnh đóng khung"
+    },
+    "tabHint": {
+      "photos": "Ảnh gốc của bạn, mỗi ảnh một tệp.",
+      "compositions": "Các bố cục Photobooth đã hoàn thành.",
+      "scrapbooks": "Các trang scrapbook đã hoàn thành.",
+      "albums": "Xuất mọi ảnh trong album, theo đúng thứ tự.",
+      "memories": "Xuất các ảnh của một kỷ niệm.",
+      "postcards": "Các bưu thiếp đã lưu.",
+      "frames": "Các ảnh đã đóng khung."
+    },
+    "empty": {
+      "photos": "Chưa có ảnh. Hãy chụp ở Photobooth.",
+      "compositions": "Chưa có dải ảnh hoàn thành.",
+      "scrapbooks": "Chưa có scrapbook.",
+      "albums": "Chưa có album nào có ảnh.",
+      "memories": "Chưa có kỷ niệm nào có ảnh.",
+      "postcards": "Chưa có bưu thiếp.",
+      "frames": "Chưa có ảnh đóng khung."
+    },
+    "selected": "Đã chọn {{count}}",
+    "selectAll": "Chọn tất cả đang hiển thị",
+    "clearSelection": "Bỏ chọn",
+    "loadMore": "Tải thêm ảnh",
+    "photoLabel": "Ảnh ngày {{date}}",
+    "photoNumber": "Ảnh {{index}}",
+    "untitled": "Chưa đặt tên",
+    "photosInGroup": "{{count}} ảnh"
+  },
+  "settings": {
+    "heading": "2. Chọn cách lưu",
+    "format": {
+      "heading": "Định dạng tệp",
+      "png": "PNG",
+      "jpeg": "JPEG",
+      "webp": "WebP",
+      "pngHint": "Không mất chất lượng, chữ sắc nét. Tệp lớn hơn.",
+      "jpegHint": "Tệp nhỏ, mở được ở mọi nơi.",
+      "webpHint": "Tệp nhỏ với chất lượng cao.",
+      "unsupported": "Trình duyệt này không hỗ trợ",
+      "detecting": "Đang kiểm tra các định dạng trình duyệt này lưu được…"
+    },
+    "quality": {
+      "label": "Chất lượng nén",
+      "value": "{{value}}%",
+      "hint": "Chất lượng cao hơn nghĩa là tệp lớn hơn. PNG luôn không mất chất lượng nên không có mục này."
+    },
+    "size": {
+      "heading": "Kích thước ảnh",
+      "full": "Kích thước đầy đủ, tối đa {{px}} px",
+      "medium": "Vừa, tối đa {{px}} px",
+      "small": "Nhỏ, tối đa {{px}} px",
+      "hint": "Cạnh dài nhất, tính bằng pixel. Ảnh đơn không bị phóng to; thiết kế được vẽ theo cỡ đã chọn. Giới hạn tối đa do ứng dụng quy định."
+    }
+  },
+  "preview": {
+    "heading": "Xem trước",
+    "none": "Hãy chọn một mục để xem trước.",
+    "loading": "Đang chuẩn bị bản xem trước…",
+    "alt": "Xem trước {{title}}",
+    "failed": "Không thể tạo bản xem trước.",
+    "note": "Bản xem trước của mục đầu tiên đã chọn, được vẽ giống hệt tệp cuối cùng.",
+    "output": "Lưu dạng {{format}}, cạnh dài tối đa {{px}} px"
+  },
+  "actions": {
+    "export": "Xuất {{count}} mục đã chọn",
+    "exporting": "Đang xuất…",
+    "cancel": "Hủy xuất",
+    "retry": "Thử lại các mục lỗi",
+    "retryOne": "Thử lại",
+    "download": "Tải xuống",
+    "downloadAll": "Tải tất cả dạng ZIP",
+    "share": "Chia sẻ",
+    "shareAll": "Chia sẻ tất cả",
+    "newExport": "Bắt đầu lần xuất mới"
+  },
+  "progress": {
+    "heading": "3. Tệp của bạn",
+    "summary": "Đã xong {{done}} / {{total}}",
+    "failedCount": "{{count}} lỗi",
+    "cancelling": "Đang hủy…",
+    "listLabel": "Tiến độ xuất",
+    "status": {
+      "queued": "Đang chờ",
+      "running": "Đang xử lý",
+      "done": "Sẵn sàng",
+      "failed": "Lỗi",
+      "cancelled": "Đã hủy"
+    },
+    "finished": "Đã xuất xong: {{done}} sẵn sàng, {{failed}} lỗi, {{cancelled}} đã hủy.",
+    "size": "{{width}} × {{height}} px · {{size}}",
+    "passthrough": "Chất lượng gốc, không nén lại",
+    "fontsFallback": "Đã dùng phông tương tự vì không tải được phông web."
+  },
+  "share": {
+    "unsupported": "Thiết bị này không hỗ trợ chia sẻ tệp. Hãy dùng Tải xuống.",
+    "shared": "Đã chia sẻ.",
+    "cancelled": "Đã hủy chia sẻ.",
+    "failed": "Chia sẻ không thành công. Bạn vẫn có thể tải tệp xuống.",
+    "note": "Chia sẻ sẽ mở bảng chia sẻ của thiết bị. Ứng dụng không bao giờ tải tệp của bạn lên."
+  },
+  "history": {
+    "heading": "Lần xuất gần đây",
+    "empty": "Chưa xuất gì.",
+    "clear": "Xóa danh sách",
+    "clearTitle": "Xóa danh sách xuất?",
+    "clearBody": "Chỉ xóa danh sách này. Tệp đã xuất và các dự án của bạn không bị ảnh hưởng.",
+    "clearConfirm": "Xóa danh sách",
+    "note": "Danh sách chỉ ghi tên tệp. Bản thân tệp do trình duyệt hoặc thiết bị của bạn lưu giữ.",
+    "failed": "Lỗi"
+  },
+  "empty": {
+    "title": "Chưa có gì để xuất",
+    "body": "Hãy tạo thứ gì đó ở Photobooth, Bưu thiếp, Khung ảnh, Kỷ niệm hoặc Scrapbook trước, rồi quay lại đây.",
+    "photobooth": "Mở Photobooth"
+  },
+  "errors": {
+    "unsupported_format": "Trình duyệt này không lưu được định dạng đó. Hãy chọn định dạng khác.",
+    "source_missing": "Bản gốc không còn khả dụng.",
+    "source_invalid": "Không thể đọc ảnh này.",
+    "render_failed": "Không thể tạo ảnh.",
+    "encode_failed": "Không thể lưu tệp ở định dạng đó.",
+    "cancelled": "Đã hủy.",
+    "loadFailed": "Không thể tải các dự án của bạn.",
+    "zipTooLarge": "Các tệp quá lớn cho một tệp ZIP. Hãy tải từng tệp.",
+    "generic": "Đã xảy ra lỗi. Các dự án của bạn vẫn an toàn.",
+    "photo_required": "Hãy thêm ảnh vào thiết kế này trước khi xuất."
+  },
+  "a11y": {
+    "itemList": "Các mục có thể xuất",
+    "selectItem": "Chọn {{title}}",
+    "progressItem": "{{filename}}: {{status}}",
+    "exportActions": "Thao tác xuất"
+  },
+  "entry": {
+    "photo": "Ảnh",
+    "composition": "Dải ảnh",
+    "scrapbook": "Trang scrapbook",
+    "archive": "Tệp ZIP",
+    "postcard": "Bưu thiếp",
+    "frame": "Ảnh đóng khung"
+  }
+}

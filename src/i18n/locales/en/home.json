@@ -1,0 +1,88 @@
+{
+  "eyebrow": "A Little Place for Your Christmas Memories",
+  "heroTitle": "Make Your Christmas Memories.",
+  "heroSubtitle": "Step into a warm holiday photobooth and creative studio. Capture photo strips, dress them in timeless frames, craft heartfelt postcards, and keep every moment privately on your device.",
+  "heroStripLabel": "DEC 2026 · 4-STRIP",
+  "heroPostcardLabel": "POSTCARD",
+  "heroPostcardWish": "Warmest Wishes",
+  "entriesHeading": "Step Into the Studio",
+  "entriesSubheading": "Five connected creative spaces designed to work together—no account required.",
+  "entries": {
+    "photobooth": {
+      "badge": "Capture",
+      "title": "Vintage Photobooth",
+      "description": "Live camera preview, gentle countdowns, instant retakes, and 1, 2, 3, 4, or 6-photo strips.",
+      "cta": "Enter Photobooth"
+    },
+    "studio": {
+      "badge": "Create",
+      "title": "Christmas Photo Studio",
+      "description": "Refine your captures or uploaded photos with festive filters, stickers, captions, and custom framing.",
+      "cta": "Open Studio"
+    },
+    "frames": {
+      "title": "Christmas Frames",
+      "description": "Browse six signature holiday frame moods.",
+      "cta": "Browse Frames"
+    },
+    "memories": {
+      "title": "Christmas Memories",
+      "description": "Save and caption keepsakes locally on your device.",
+      "cta": "Open Memories"
+    },
+    "postcards": {
+      "title": "Christmas Postcards",
+      "description": "Turn favorite strips or photos into greeting cards.",
+      "cta": "Create Postcard"
+    }
+  },
+  "framesSection": {
+    "eyebrow": "Curated Collections",
+    "heading": "Six Signature Christmas Frame Moods",
+    "subheading": "From heirloom cardstock to analog film grain and starry midnight gold.",
+    "viewAll": "Explore All Frames",
+    "themes": {
+      "classic": {
+        "name": "Classic Christmas",
+        "mood": "Heirloom ivory, evergreen & champagne gold"
+      },
+      "vintage": {
+        "name": "Vintage Film",
+        "mood": "Analog sprocket borders & warm grain"
+      },
+      "snowy": {
+        "name": "Snowy Dream",
+        "mood": "Frosted whites & delicate winter light"
+      },
+      "cozy": {
+        "name": "Cozy Winter",
+        "mood": "Oatmeal linen, cocoa tones & cabin warmth"
+      },
+      "pink": {
+        "name": "Pink Christmas",
+        "mood": "Playful blush cream & rose-gold charm"
+      },
+      "midnight": {
+        "name": "Midnight Christmas",
+        "mood": "Deep evergreen night & starry gold"
+      }
+    }
+  },
+  "memoriesSection": {
+    "eyebrow": "Preserve Privately",
+    "heading": "Your Personal Christmas Album, Kept on Your Device",
+    "description": "Every strip, studio edit, and postcard can be saved locally in your browser with personal captions—no sign-up, no cloud uploads, and full control to download or delete anytime.",
+    "cta": "Visit Christmas Memories",
+    "sampleCaption1": "Christmas Eve by the tree · 2026",
+    "sampleCaption2": "Hot cocoa & film strips"
+  },
+  "postcardSection": {
+    "eyebrow": "Share Warmth",
+    "heading": "Send a Thoughtful Christmas Postcard",
+    "description": "Place your favorite photo strip or snapshot onto curated stationery, write a personal holiday wish in English or Vietnamese, and export a crisp keepsake ready to share.",
+    "cta": "Open Postcard Studio",
+    "previewTo": "To: Someone Special",
+    "previewWish": "Wishing you warmth, laughter, and quiet winter magic.",
+    "previewFrom": "From: With Love"
+  }
+}

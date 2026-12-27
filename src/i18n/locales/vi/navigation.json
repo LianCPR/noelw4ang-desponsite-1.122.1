@@ -1,0 +1,23 @@
+{
+  "home": "Trang Chủ",
+  "photobooth": "Photobooth",
+  "studio": "Studio Sáng Tạo",
+  "studioShort": "Studio",
+  "frames": "Khung Ảnh",
+  "memories": "Kỷ Niệm",
+  "postcards": "Thiệp Giáng Sinh",
+  "export": "Xuất & Chia Sẻ",
+  "more": "Thêm",
+  "footer": {
+    "explore": "Khám Phá Studio",
+    "privacyTitle": "Ưu Tiên Riêng Tư",
+    "privacyNote": "Camera và hình ảnh của bạn được xử lý hoàn toàn trên trình duyệt. Không có dữ liệu nào được tải lên khi chưa có sự đồng ý.",
+    "creditTitle": "Credit & Kết Nối",
+    "creditBy": "Thiết kế & phát triển bởi",
+    "personalSite": "Trang Cá Nhân",
+    "socialsLabel": "Liên kết mạng xã hội",
+    "copyright": "NOELW4ANG — Lưu Giữ Kỷ Niệm Giáng Sinh Của Bạn.",
+    "terms": "Điều Khoản Dịch Vụ",
+    "privacy": "Chính Sách Bảo Mật"
+  }
+}

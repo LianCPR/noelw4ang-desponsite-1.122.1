@@ -1,0 +1,23 @@
+{
+  "home": "Home",
+  "photobooth": "Photobooth",
+  "studio": "Creative Studio",
+  "studioShort": "Studio",
+  "frames": "Frames",
+  "memories": "Memories",
+  "postcards": "Postcards",
+  "export": "Export & Share",
+  "more": "More",
+  "footer": {
+    "explore": "Explore Studio",
+    "privacyTitle": "Privacy-First",
+    "privacyNote": "Your camera and photos are processed locally in your browser. Nothing is uploaded without your permission.",
+    "creditTitle": "Credits & Connect",
+    "creditBy": "Designed & built by",
+    "personalSite": "Personal Website",
+    "socialsLabel": "Social links",
+    "copyright": "NOELW4ANG — Make Your Christmas Memories.",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy"
+  }
+}

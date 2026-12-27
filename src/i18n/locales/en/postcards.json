@@ -1,0 +1,97 @@
+{
+  "eyebrow": "Postcard Studio",
+  "title": "Send a little Christmas",
+  "subtitle": "Pick a design, add your photo and write your wishes. Everything stays on this device.",
+  "templatesHeading": "Choose a design",
+  "use": "Use {{name}}",
+  "mine": "Your postcards",
+  "empty": "No postcards yet. Choose a design above to begin.",
+  "photoWaiting": "Your chosen photo will be added.",
+  "templates": {
+    "classic": {
+      "name": "Classic Christmas",
+      "description": "Burgundy, gold rules and holly.",
+      "greeting": "Merry Christmas"
+    },
+    "vintage": {
+      "name": "Vintage Film",
+      "description": "Film edges and warm paper.",
+      "greeting": "Season's Greetings"
+    },
+    "snowy": {
+      "name": "Snowy Dream",
+      "description": "Frosted sky and soft corners.",
+      "greeting": "Let it snow"
+    },
+    "cozy": {
+      "name": "Cozy Winter",
+      "description": "Plaid warmth and a tilted print.",
+      "greeting": "Warm wishes"
+    },
+    "pink": {
+      "name": "Pink Christmas",
+      "description": "Candy stripes and blush.",
+      "greeting": "Merry & bright"
+    },
+    "midnight": {
+      "name": "Midnight Christmas",
+      "description": "Stars, moon and gold.",
+      "greeting": "Silent night"
+    }
+  },
+  "editor": {
+    "preview": "Postcard preview",
+    "template": "Design",
+    "background": "Background",
+    "text": "Your words",
+    "greeting": "Greeting",
+    "to": "To",
+    "message": "Message",
+    "from": "From",
+    "align": "Alignment",
+    "left": "Left",
+    "center": "Center",
+    "right": "Right",
+    "font": "Typeface",
+    "display": "Display",
+    "sans": "Sans",
+    "script": "Handwritten",
+    "color": "Text color",
+    "colorDefault": "Design default",
+    "ornaments": "Decorations",
+    "on": "Shown",
+    "off": "Hidden",
+    "preset": "Ready-made wishes",
+    "presetPlaceholder": "Choose a wish to use as the message",
+    "stickers": "Stickers",
+    "addSticker": "Add {{name}}",
+    "removeSticker": "Remove {{name}}"
+  },
+  "colors": {
+    "brown": "Warm brown",
+    "burgundy": "Burgundy",
+    "forest": "Forest green",
+    "cream": "Cream",
+    "gold": "Gold"
+  },
+  "backgrounds": {
+    "cream": "Cream",
+    "burgundy": "Burgundy",
+    "kraft": "Kraft",
+    "sepia": "Sepia",
+    "frost": "Frost",
+    "dusk": "Dusk",
+    "plaid": "Green plaid",
+    "cocoa": "Cocoa",
+    "blush": "Blush",
+    "rose": "Rose",
+    "night": "Night sky",
+    "espresso": "Espresso"
+  },
+  "presets": {
+    "warm": "Wishing you a warm and peaceful Christmas.",
+    "joy": "May your days be merry and full of light.",
+    "family": "Sending love to you and your family this Christmas.",
+    "newyear": "Merry Christmas and a happy New Year!"
+  }
+}

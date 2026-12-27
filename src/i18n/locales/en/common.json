@@ -1,0 +1,35 @@
+{
+  "brandName": "NOELW4ANG",
+  "tagline": "Make Your Christmas Memories.",
+  "actions": {
+    "getStarted": "Start Photobooth",
+    "openStudio": "Open Creative Studio",
+    "browseFrames": "Browse Frames",
+    "viewMemories": "View Memories",
+    "openPostcards": "Create Postcard",
+    "export": "Export & Share",
+    "reload": "Reload Studio",
+    "backHome": "Return Home",
+    "close": "Close",
+    "retry": "Try Again"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "vi": "Tiếng Việt",
+    "switchTo": "Switch language to {{lang}}"
+  },
+  "privacy": {
+    "localBadge": "Local-first & private — photos stay on your device.",
+    "memoryFallbackNotice": "Browser storage is unavailable in this session. Creations remain in temporary memory until you download them."
+  },
+  "status": {
+    "loading": "Preparing your holiday studio...",
+    "comingSoon": "Module foundation ready — full experience arriving in upcoming phases."
+  },
+  "a11y": {
+    "skipToContent": "Skip to main content",
+    "mainNavigation": "Main navigation",
+    "mobileNavigation": "Mobile navigation"
+  }
+}

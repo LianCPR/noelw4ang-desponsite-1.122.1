@@ -1,0 +1,76 @@
+{
+  "eyebrow": "Scrapbook",
+  "back": "Back to memories",
+  "titleLabel": "Scrapbook title",
+  "titlePlaceholder": "Winter holiday page",
+  "previewAlt": "Preview of the scrapbook page",
+  "previewLabel": "Page preview",
+  "layout": {
+    "heading": "Layout",
+    "polaroid-pile": "Polaroid pile",
+    "grid-four": "Four-up grid",
+    "hero-trio": "Hero and trio",
+    "film-row": "Film row",
+    "photosCount": "{{count}} photos"
+  },
+  "background": {
+    "heading": "Paper",
+    "cream": "Cream paper",
+    "kraft": "Kraft paper",
+    "forest": "Forest green",
+    "burgundy": "Burgundy"
+  },
+  "slots": {
+    "heading": "Photos and captions",
+    "keepNote": "Photos in spots this layout does not use are kept if you switch layouts.",
+    "slotLabel": "Photo {{index}}",
+    "choose": "Choose photo",
+    "replace": "Replace photo",
+    "remove": "Remove photo",
+    "empty": "Empty frame",
+    "caption": "Caption for photo {{index}}",
+    "captionPlaceholder": "Add a caption",
+    "moveEarlier": "Move photo {{index}} earlier",
+    "moveLater": "Move photo {{index}} later"
+  },
+  "decorations": {
+    "heading": "Decorations",
+    "star": "Star",
+    "snowflake": "Snowflake",
+    "holly": "Holly",
+    "ornament": "Ornament",
+    "add": "Add {{name}}",
+    "remove": "Remove {{name}}",
+    "full": "All decoration spots on this layout are in use.",
+    "placed": "Placed decorations",
+    "none": "No decorations yet"
+  },
+  "status": {
+    "idle": "All changes are saved",
+    "dirty": "Unsaved changes",
+    "saving": "Saving…",
+    "saved": "Saved on this device",
+    "error": "Could not save. Your last changes are still on screen.",
+    "retrySave": "Save again",
+    "fontsFallback": "Some fonts could not load, so a similar font is used for now."
+  },
+  "delete": {
+    "button": "Delete scrapbook",
+    "title": "Delete this scrapbook?",
+    "body": "“{{title}}” will be deleted. The photos stay in your library.",
+    "confirm": "Delete scrapbook",
+    "done": "Scrapbook deleted."
+  },
+  "notFound": {
+    "title": "Scrapbook not found",
+    "body": "It may have been deleted."
+  },
+  "errors": {
+    "loadFailed": "This scrapbook could not be opened.",
+    "titleTooLong": "The title can be up to {{max}} characters.",
+    "captionTooLong": "Captions can be up to {{max}} characters.",
+    "noFreeAnchor": "All decoration spots are in use.",
+    "renderFailed": "The preview could not be drawn."
+  },
+  "untitled": "Untitled scrapbook"
+}

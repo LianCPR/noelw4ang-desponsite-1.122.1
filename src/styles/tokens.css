@@ -1,0 +1,87 @@
+/* NOELW4ANG Design Tokens — Source: docs/01_ui_ux_design/DESIGN_TOKENS.md */
+
+:root {
+  /* Surfaces & Backgrounds */
+  --noel-color-bg-canvas: #faf5ec;
+  --noel-color-bg-surface: #fffdf9;
+  --noel-color-bg-subtle: #f2e9da;
+  --noel-color-bg-stage: #18120e;
+  --noel-color-bg-midnight: #163024;
+
+  /* Brand & Accents */
+  --noel-color-brand-primary: #7a1f2b;
+  --noel-color-brand-primary-hover: #5e1520;
+  --noel-color-brand-primary-active: #4a1019;
+  --noel-color-brand-secondary: #1f4232;
+  --noel-color-brand-secondary-hover: #163024;
+  --noel-color-accent-gold: #c9a461;
+  --noel-color-accent-gold-soft: #f5ecd9;
+
+  /* Text & Borders */
+  --noel-color-text-primary: #2e1f16;
+  --noel-color-text-secondary: #6b5446;
+  --noel-color-text-muted: #8c7768;
+  --noel-color-text-inverse: #fffdf9;
+  --noel-color-border-subtle: #e6dbc9;
+  --noel-color-border-default: #d8cbb8;
+  --noel-color-border-strong: #b8a38c;
+
+  /* Semantic */
+  --noel-color-success: #235c3f;
+  --noel-color-success-bg: #e6f2eb;
+  --noel-color-warning: #9e6614;
+  --noel-color-warning-bg: #fbf2e1;
+  --noel-color-error: #a62633;
+  --noel-color-error-bg: #fceaed;
+  --noel-color-info: #2e5266;
+  --noel-color-info-bg: #e8f0f4;
+
+  /* Typography */
+  --noel-font-display: "Archivo", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --noel-font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --noel-font-script: "Dancing Script", Georgia, cursive;
+  --noel-font-mono: "Archivo", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Spacing (4px base grid) */
+  --noel-space-1: 4px;
+  --noel-space-2: 8px;
+  --noel-space-3: 12px;
+  --noel-space-4: 16px;
+  --noel-space-5: 20px;
+  --noel-space-6: 24px;
+  --noel-space-8: 32px;
+  --noel-space-12: 48px;
+  --noel-space-16: 64px;
+  --noel-space-24: 96px;
+
+  /* Radii */
+  --noel-radius-none: 0px;
+  --noel-radius-xs: 4px;
+  --noel-radius-sm: 8px;
+  --noel-radius-md: 12px;
+  --noel-radius-lg: 16px;
+  --noel-radius-xl: 24px;
+  --noel-radius-pill: 9999px;
+
+  /* Shadows */
+  --noel-shadow-sm: 0 1px 3px rgba(46, 31, 22, 0.08);
+  --noel-shadow-md: 0 6px 16px rgba(46, 31, 22, 0.1);
+  --noel-shadow-lg: 0 14px 32px rgba(46, 31, 22, 0.14);
+  --noel-shadow-polaroid: 0 8px 20px rgba(46, 31, 22, 0.12), 0 1px 4px rgba(46, 31, 22, 0.06);
+
+  /* Opacity & Z-Index */
+  --noel-opacity-disabled: 0.45;
+  --noel-opacity-overlay: 0.6;
+  --noel-z-base: 0;
+  --noel-z-decor: 10;
+  --noel-z-sticky: 100;
+  --noel-z-drawer: 200;
+  --noel-z-modal: 300;
+  --noel-z-toast: 400;
+
+  /* Motion */
+  --noel-ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --noel-duration-fast: 150ms;
+  --noel-duration-normal: 250ms;
+  --noel-duration-slow: 400ms;
+}

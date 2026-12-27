@@ -1,0 +1,57 @@
+{
+  "photo": {
+    "heading": "Ảnh",
+    "current": "Ảnh đã chọn",
+    "choose": "Chọn ảnh",
+    "replace": "Đổi ảnh",
+    "remove": "Gỡ ảnh",
+    "missing": "Ảnh này không còn nữa. Hãy chọn ảnh khác.",
+    "zoom": "Phóng to",
+    "horizontal": "Dời trái/phải",
+    "vertical": "Dời lên/xuống",
+    "reset": "Đặt lại vị trí"
+  },
+  "works": {
+    "untitled": "Chưa đặt tên",
+    "error": "Không thực hiện được. Các mục đã lưu vẫn an toàn.",
+    "loading": "Đang tải…",
+    "open": "Mở {{title}}",
+    "rename": "Đổi tên",
+    "duplicate": "Nhân đôi",
+    "delete": "Xóa",
+    "export": "Xuất",
+    "renameTitle": "Đổi tên",
+    "close": "Đóng hộp thoại",
+    "name": "Tên",
+    "cancel": "Hủy",
+    "save": "Lưu",
+    "copyOf": "Bản sao của {{title}}",
+    "duplicated": "Đã nhân đôi.",
+    "renamed": "Đã đổi tên.",
+    "deleted": "Đã xóa.",
+    "deleteTitle": "Xóa mục này?",
+    "deleteBody": "“{{title}}” sẽ bị xóa. Ảnh vẫn được giữ trong thư viện."
+  },
+  "editor": {
+    "back": "Quay lại thư viện",
+    "titleLabel": "Tên tác phẩm",
+    "missingTitle": "Không tìm thấy",
+    "missingBody": "Có thể mục này đã bị xóa.",
+    "status": {
+      "idle": "Mọi thay đổi đã được lưu",
+      "dirty": "Có thay đổi chưa lưu",
+      "saving": "Đang lưu…",
+      "saved": "Đã lưu trên thiết bị này",
+      "error": "Không thể lưu"
+    },
+    "retry": "Lưu lại",
+    "overflow": "Có đoạn chữ quá dài. Hãy rút ngắn để không bị cắt.",
+    "fontsFallback": "Không tải được phông web nên đang dùng phông tương tự."
+  },
+  "orientation": {
+    "heading": "Hướng khổ",
+    "portrait": "Dọc",
+    "landscape": "Ngang",
+    "square": "Vuông"
+  }
+}

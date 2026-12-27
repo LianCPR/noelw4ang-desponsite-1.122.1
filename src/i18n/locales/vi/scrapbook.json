@@ -1,0 +1,76 @@
+{
+  "eyebrow": "Scrapbook",
+  "back": "Quay lại kỷ niệm",
+  "titleLabel": "Tiêu đề scrapbook",
+  "titlePlaceholder": "Trang kỳ nghỉ mùa đông",
+  "previewAlt": "Xem trước trang scrapbook",
+  "previewLabel": "Xem trước trang",
+  "layout": {
+    "heading": "Bố cục",
+    "polaroid-pile": "Chồng polaroid",
+    "grid-four": "Lưới bốn ảnh",
+    "hero-trio": "Ảnh chính và ba ảnh nhỏ",
+    "film-row": "Cuộn phim",
+    "photosCount": "{{count}} ảnh"
+  },
+  "background": {
+    "heading": "Giấy nền",
+    "cream": "Giấy kem",
+    "kraft": "Giấy kraft",
+    "forest": "Xanh rừng thông",
+    "burgundy": "Đỏ burgundy"
+  },
+  "slots": {
+    "heading": "Ảnh và chú thích",
+    "keepNote": "Ảnh ở những vị trí bố cục này không dùng vẫn được giữ nếu bạn đổi bố cục.",
+    "slotLabel": "Ảnh {{index}}",
+    "choose": "Chọn ảnh",
+    "replace": "Đổi ảnh",
+    "remove": "Gỡ ảnh",
+    "empty": "Khung trống",
+    "caption": "Chú thích cho ảnh {{index}}",
+    "captionPlaceholder": "Thêm chú thích",
+    "moveEarlier": "Dời ảnh {{index}} lên trước",
+    "moveLater": "Dời ảnh {{index}} ra sau"
+  },
+  "decorations": {
+    "heading": "Trang trí",
+    "star": "Ngôi sao",
+    "snowflake": "Bông tuyết",
+    "holly": "Cây ô rô",
+    "ornament": "Quả châu",
+    "add": "Thêm {{name}}",
+    "remove": "Gỡ {{name}}",
+    "full": "Mọi vị trí trang trí của bố cục này đã được dùng.",
+    "placed": "Trang trí đã đặt",
+    "none": "Chưa có trang trí"
+  },
+  "status": {
+    "idle": "Mọi thay đổi đã được lưu",
+    "dirty": "Có thay đổi chưa lưu",
+    "saving": "Đang lưu…",
+    "saved": "Đã lưu trên thiết bị này",
+    "error": "Không thể lưu. Các thay đổi gần nhất vẫn còn trên màn hình.",
+    "retrySave": "Lưu lại",
+    "fontsFallback": "Một số phông chữ chưa tải được nên tạm dùng phông tương tự."
+  },
+  "delete": {
+    "button": "Xóa scrapbook",
+    "title": "Xóa scrapbook này?",
+    "body": "“{{title}}” sẽ bị xóa. Ảnh vẫn được giữ trong thư viện.",
+    "confirm": "Xóa scrapbook",
+    "done": "Đã xóa scrapbook."
+  },
+  "notFound": {
+    "title": "Không tìm thấy scrapbook",
+    "body": "Có thể scrapbook đã bị xóa."
+  },
+  "errors": {
+    "loadFailed": "Không thể mở scrapbook này.",
+    "titleTooLong": "Tiêu đề tối đa {{max}} ký tự.",
+    "captionTooLong": "Chú thích tối đa {{max}} ký tự.",
+    "noFreeAnchor": "Mọi vị trí trang trí đã được dùng.",
+    "renderFailed": "Không thể vẽ bản xem trước."
+  },
+  "untitled": "Scrapbook chưa đặt tên"
+}
